@@ -15,13 +15,13 @@ Baráth Réka, Isztl Dominik, Szabó Mózes
 </details>
 
 **DOKUMENTÁCIÓ:**
-- 👤 [Használati esetdiagram](Home/{Használati-esetdiagram}) megtekintése
-- 📰 [Drótváz](Home/Drótváz) megtekintése
-- 📊 [Osztálydiagram](Home/Osztálydiagram) megtekintése
-- ✨ [Felhasználói történetek](Home/Felhasználói-történetek) megtekintése
-- 🔨 [Választott részfeladatok](Home/Választott-részfeladatok) megtekintése
-- 📋 [Megvalósíthatósági terv](Home/Megvalósíthatósági-terv) megtekintése
-- 📑 [Funkcionális specifikáció](Home/Funkcionális-specifikáció) megtekintése
-- ⚙️ [Nem funkcionális specifikáció](Home/Nem-funkcionális-specifikáció) megtekintése
+- 👤 [Használati esetdiagram](https://github.com/szabomozes/SimbaTech/wiki/Haszn%C3%A1lati-esetdiagram) megtekintése
+- 📰 [Drótváz](https://github.com/szabomozes/SimbaTech/wiki/Dr%C3%B3tv%C3%A1z) megtekintése
+- 📊 [Osztálydiagram](https://github.com/szabomozes/SimbaTech/wiki/Oszt%C3%A1lydiagram) megtekintése
+- ✨ [Felhasználói történetek](https://github.com/szabomozes/SimbaTech/wiki/Felhaszn%C3%A1l%C3%B3i-t%C3%B6rt%C3%A9netek) megtekintése
+- 🔨 [Választott részfeladatok](https://github.com/szabomozes/SimbaTech/wiki/V%C3%A1lasztott-r%C3%A9szfeladatok) megtekintése
+- 📋 [Megvalósíthatósági terv](https://github.com/szabomozes/SimbaTech/wiki/Megval%C3%B3s%C3%ADthat%C3%B3s%C3%A1gi-terv) megtekintése
+- 📑 [Funkcionális specifikáció](https://github.com/szabomozes/SimbaTech/wiki/Funkcion%C3%A1lis-specifik%C3%A1ci%C3%B3) megtekintése
+- ⚙️ [Nem funkcionális specifikáció](https://github.com/szabomozes/SimbaTech/wiki/Nem-funkcion%C3%A1lis-specifik%C3%A1ci%C3%B3) megtekintése
 
    
