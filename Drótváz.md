@@ -1,25 +1,18 @@
 <details><summary><h3>📌 Menü</h3></summary>
-![image](https://github.com/user-attachments/assets/a7a3411f-d971-4bfd-a249-7f6610ccadbe)
-
+![wireframe1](https://github.com/user-attachments/assets/b6c08c74-856f-463b-9fc0-aa307ca4acb4)
 </details>
 <details><summary><h3>🎮 Játékfelület - Alap</h3></summary>
-![wireframe_gamepanel](uploads/d79a58521290dd2853bfbbba39836309/wireframe_gamepanel.png)
-</details>
+![wireframe2](https://github.com/user-attachments/assets/f7d658ab-2ea0-4050-b224-ab9b0c74695d)</details>
 <details><summary><h3>🛣️ Játékfelület - Útépítés tervezése</h3></summary>
-![wireframe_road](uploads/0b56b4559a16a901903402311bcd68b2/wireframe_road.png)
-</details>
+![wireframe3](https://github.com/user-attachments/assets/c72c5e2e-db54-48aa-ba6c-c53badafad4e)</details>
 <details><summary><h3>❌ Játékfelület - Sikertelen útvétel</h3></summary>
-![wireframe_NOroad](uploads/81e28932c1721712f7f3c7cfe486f1fd/wireframe_NOroad.png)
-</details>
+![wireframe4](https://github.com/user-attachments/assets/262cd9d6-3d68-4cf7-a03b-d2d87554a298)</details>
 <details><summary><h3>❌ Játékfelület - Sikertelen vétel (egyéb)</h3></summary>
-![wireframe_NObuy](uploads/d09dd68492c48bdc1c13cacfd187f560/wireframe_NObuy.png)
-</details>
+![wireframe5](https://github.com/user-attachments/assets/f9571b23-6f24-4dec-a2d4-2a0c1eacf607)</details>
 <details><summary><h3>❎ Veszteség</h3></summary>
-![wireframe_lose](uploads/91c4e5db4bf8327cb0cd1e3522c905a6/wireframe_lose.png)
-</details>
+![wireframe6](https://github.com/user-attachments/assets/1ec9f3fa-eeb6-4efd-9344-5f0c993e3f75)</details>
 <details><summary><h3>✅ Nyereség</h3></summary>
-![wireframe_win](uploads/9b8ba2c5f057bf0f95305697f4116a95/wireframe_win.png)
-</details>
+![wireframe7](https://github.com/user-attachments/assets/84ad5fa4-2225-4aad-a0e2-4ddfe9bd85e4)</details>
 <details><summary><h3>📷 Játékfelület – Kész állapot </h3></summary>
 ![welcome](uploads/b3025aae100c0bbf1a05f310a4ee01c5/welcome.png){width=1438 height=759}
 ![game](uploads/d55a650e98f08615be0f90527c968b9f/game.png){width=1440 height=753}
