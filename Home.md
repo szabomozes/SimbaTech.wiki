@@ -1,3 +1,5 @@
+ℹ️ A jelenlegi wiki tartalma manuálisan került átemelésre a projekt eredeti GitLab wiki oldaláról.
+
 Welcome to the SimbaTech wiki!
 **A JÁTÉK CÉLJA:**
 > A projektünk egy tycoon-hoz hasonló szafaris valós idejű szimulátor, aminek megrendelését 2025. február 10-én kaptuk.
